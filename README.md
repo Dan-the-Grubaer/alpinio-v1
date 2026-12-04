@@ -13,7 +13,16 @@ Dieses Repository zeigt den Stand der ersten Version, mit einer ehrlichen Liste 
 
 ![Zimmerplan mit zwei Testbuchungen](docs/zimmerplan.png)
 
-<p align="center"><img src="docs/buchung.png" alt="Formular für eine neue Reservierung" width="600"></p>
+<table>
+  <tr>
+    <td><img src="docs/buchung.png" alt="Formular für eine neue Reservierung"></td>
+    <td><img src="docs/dashboard.png" alt="Dashboard mit Chart.js-Diagrammen"></td>
+  </tr>
+  <tr>
+    <td align="center">Neue Reservierung</td>
+    <td align="center">Dashboard (Gerüst, noch mit Beispieldaten)</td>
+  </tr>
+</table>
 
 ## Funktionen
 
