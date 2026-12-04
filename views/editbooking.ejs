@@ -1,0 +1,35 @@
+<%- include('./partials/topbar') %>
+<section class="mainwindow">
+  <%- include('./partials/aside') %>
+  <div class="form-wrapper">
+    <h1>Reservierung bearbeiten</h1>
+    <div class="bookingformbox">
+      <br /><br /><br />
+      <form class="editbookingform bookingform">
+        <label for="guest">Gast</label>
+        <input
+          class="searchfield"
+          id="guest"
+          type="text"
+          placeholder="Geben Sie einen Namen ein"
+          name="guest"
+        />
+        <div class="searchResults"></div>
+        <label for="persons">Personenanzahl</label>
+        <input type="number" name="persons" id="persons" />
+        <label for="arrival">Anreise</label>
+        <input type="date" name="arrival" required id="arrival" />
+        <label for="departure">Abreise</label>
+        <input type="date" name="departure" required id="departure" />
+        <label for="room">Zimmer</label>
+        <select name="room" required id="room"></select>
+        <label for="price">Preis</label>
+        <input type="text" name="price" id="price" />
+        <div class="buttonbox">
+          <button class="submitbutton" type="submit">Bestätigen</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+<script type="module" src="/js/createbooking.js"></script>

@@ -1,0 +1,50 @@
+.clientwrapper {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  box-shadow: 0.5rem 0.5rem 0.5rem rgba(0, 0, 0, 0.3);
+  box-shadow: -0.1rem -0.1rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.clientdetailcontainer {
+  width: 45%;
+  height: 45%;
+  border-radius: 1rem;
+  box-shadow: -0.1rem -0.1rem 0.5rem rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.noticearea {
+  width: 90%;
+  height: auto;
+  padding: 0.5rem;
+}
+
+.singleNotice {
+  padding: 0.2rem;
+  font-size: 1.3rem;
+}
+
+.details {
+  padding: 0;
+  margin-top: 0.3rem;
+  font-size: 1.5rem;
+}
+
+.notes {
+  display: flex;
+  flex-direction: column;
+}
+
+.noticeinput {
+  width: 90%;
+  height: 40%;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  font-size: 1.5rem;
+  border: 0.1rem solid rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+  resize: none;
+}

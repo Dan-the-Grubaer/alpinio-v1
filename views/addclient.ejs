@@ -1,0 +1,91 @@
+<%- include('./partials/topbar') %>
+<section class="mainwindow">
+  <%- include('./partials/aside') %>
+  <div class="form-wrapper">
+    <h1>Neuer Gast</h1>
+    <form class="clientform">
+      <div class="formbox">
+        <label for="surname">Nachname</label>
+        <input type="text" name="surname" required />
+        <label for="firstname">Vorname</label>
+        <input type="text" name="firstname" />
+        <label for="address">Adresse</label>
+        <input type="text" name="address" />
+        <label for="zipcode">Postleitzahl</label>
+        <input type="text" name="zipcode" />
+        <label for="city">Stadt</label>
+        <input type="text" name="city" />
+        <label for="country">Land</label>
+        <input type="text" name="country" />
+      </div>
+      <div class="formbox">
+        <label for="email">E-mail</label>
+        <input type="email" name="email" />
+        <label for="birthdate">Geburtsdatum</label>
+        <input type="text" name="birthdate" />
+        <label for="idnumber">Ausweis-, Passnummer</label>
+        <input type="text" name="idnumber" />
+        <label for="nationality">Nationalität</label>
+        <input type="text" name="nationality" />
+        <button class="submitbutton" type="submit">Erstellen</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+  const $clientform = document.querySelector(".clientform");
+  const $submitbutton = document.querySelector(".submitbuttoon");
+
+  $clientform.addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    //get the values
+
+    const surname = $clientform.surname.value;
+    const firstname = $clientform.firstname.value;
+    const address = $clientform.address.value;
+    const zipcode = $clientform.zipcode.value;
+    const city = $clientform.city.value;
+    const country = $clientform.country.value;
+    const email = $clientform.email.value;
+    const birthdate = $clientform.birthdate.value;
+    const idnumber = $clientform.idnumber.value;
+    const nationality = $clientform.nationality.value;
+
+    try {
+      const result = await fetch("/addclient", {
+        method: "POST",
+        body: JSON.stringify({
+          surname,
+          firstname,
+          address,
+          zipcode,
+          city,
+          country,
+          email,
+          birthdate,
+          idnumber,
+          nationality,
+        }),
+        headers: { "Content-Type": "application/json" },
+      });
+
+      const data = await result.json();
+      console.log(data);
+
+      $clientform.surname.value = "";
+      $clientform.firstname.value = "";
+      $clientform.address.value = "";
+      $clientform.zipcode.value = "";
+      $clientform.city.value = "";
+      $clientform.country.value = "";
+      $clientform.email.value = "";
+      $clientform.birthdate.value = "";
+      $clientform.idnumber.value = "";
+      $clientform.nationality.value = "";
+    } catch (error) {
+      console.log(error);
+    }
+  });
+</script>

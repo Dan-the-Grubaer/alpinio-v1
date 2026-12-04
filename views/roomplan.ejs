@@ -1,0 +1,16 @@
+<%- include('./partials/topbar') %>
+
+<section class="mainwindow">
+  <%- include('./partials/aside') %>
+  <div class="calendarwrapper">
+    <div class="head">
+      <input type="date" name="datum" id="dateinput" />
+      <button class="todaybutton">Heute</button>
+    </div>
+    <div class="calendarboxwrapper">
+      <div class="roomcolumn"></div>
+      <div class="calendarbox"></div>
+    </div>
+  </div>
+</section>
+<script type="module" src="/js/roomplan.js"></script>

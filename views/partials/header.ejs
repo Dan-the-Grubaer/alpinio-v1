@@ -1,0 +1,15 @@
+<nav>
+  <a href="#">Home</a>
+  <% if (user) { %>
+  <img src="../assets/GBbooking.svg" alt="Logo Gbooking" />
+  <% } %>
+  <ul class="navlist">
+    <% if (user) { %>
+    <li>Eingeloggt als <%= user.email %></li>
+    <li><a href="./Logout">Logout</a></li>
+    <% } else { %>
+    <li><a href="./signup">Registrieren</a></li>
+    <li><a href="./login">Login</a></li>
+    <% } %>
+  </ul>
+</nav>

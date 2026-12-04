@@ -1,0 +1,27 @@
+aside {
+  width: 15%;
+  height: 90rem;
+  box-shadow: 0.3em 0.1em 1em rgba(27, 27, 27, 0.6);
+}
+
+.aside-list {
+  list-style: none;
+  margin-left: 2rem;
+}
+
+.aside-item {
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+.aside-item a {
+  padding: 0.6rem;
+  font-size: 1.5rem;
+  border-radius: 0.3rem;
+  color: black;
+}
+
+.aside-item a:hover {
+  background: var(--hoover-button);
+  color: var(--main-letter);
+}

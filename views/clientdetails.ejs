@@ -1,0 +1,25 @@
+<%- include('./partials/topbar') %>
+<section class="mainwindow">
+  <%- include('./partials/aside') %>
+  <div class="clientwrapper">
+    <div class="clientdetailcontainer maindates">
+      <h2>Gästedaten</h2>
+      <br />
+    </div>
+    <div class="clientdetailcontainer history">
+      <h2>Gasthistory</h2>
+      <br />
+    </div>
+    <div class="clientdetailcontainer notes">
+      <h2>Notizen</h2>
+      <br />
+      <div class="noticearea"></div>
+      <button class="submitbutton noticebutton">Notiz hinzufügen</button>
+    </div>
+    <div class="clientdetailcontainer moredates">
+      <h2>Sonstige Daten</h2>
+      <br />
+    </div>
+  </div>
+</section>
+<script type="module" src="/js/clientdetails.js"></script>

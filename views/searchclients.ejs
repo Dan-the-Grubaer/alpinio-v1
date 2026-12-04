@@ -1,0 +1,15 @@
+<%- include('./partials/topbar') %>
+<section class="mainwindow">
+  <%- include('./partials/aside') %>
+  <div class="mainbox">
+    <label for="searchfield">Suche</label>
+    <input
+      class="searchfield"
+      type="text"
+      placeholder="Tippen Sie einen Namen ein"
+    />
+    <div class="searchResults"></div>
+    <button class="submitbutton">Auswählen</button>
+  </div>
+</section>
+<script type="module" src="/js/searchclient.js"></script>

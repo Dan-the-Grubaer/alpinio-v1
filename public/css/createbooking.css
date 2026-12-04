@@ -1,0 +1,25 @@
+.bookingformbox {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.bookingform {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.bookingform > label {
+  left: 0;
+}
+
+input {
+  width: 100%;
+}
+
+.buttonbox {
+  display: flex;
+  justify-content: space-between;
+}

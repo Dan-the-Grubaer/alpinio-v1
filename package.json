@@ -1,0 +1,26 @@
+{
+  "name": "alpinio-v1",
+  "version": "1.0.0",
+  "description": "Erste Version von Alpinio: Buchungs- und Zimmerplan-System für kleine Hotels (Node.js, Express, MongoDB/Mongoose, EJS)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "dev": "node --env-file=.env --watch server.js"
+  },
+  "author": "Daniel Gruber",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.6",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-ejs-layouts": "^2.5.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.2.4",
+    "validator": "^13.11.0"
+  }
+}

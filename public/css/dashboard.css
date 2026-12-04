@@ -1,0 +1,47 @@
+.mainwindow {
+  display: flex;
+  flex-wrap: nowrap;
+  width: auto;
+  margin-left: 0.5rem;
+  margin-top: 0.5rem;
+  flex-grow: 1;
+  box-shadow: 0.3em 0.3em 1em rgba(27, 27, 27, 0.6);
+}
+
+.chartwrapper {
+  margin-top: 0.5rem;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 90rem;
+  height: 100%;
+}
+
+.chartcontainer {
+  position: relative;
+  width: 49%;
+  max-width: 40rem;
+  height: calc(50% - 2.5px);
+  height: 40rem;
+}
+
+.charts {
+  width: 40rem;
+}
+
+.placeholder {
+  width: 100%;
+}
+
+.chart1 {
+}
+
+.chart2 {
+}
+
+.chart3 {
+}
+
+.chart4 {
+}

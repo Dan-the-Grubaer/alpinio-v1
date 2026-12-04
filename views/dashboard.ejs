@@ -1,0 +1,86 @@
+<%- include('./partials/topbar') %>
+<section class="mainwindow">
+  <%- include('./partials/aside') %>
+
+  <div class="chartwrapper">
+    <div class="chart1 chartcontainer">
+      <canvas id="myChart" class="charts"></canvas>
+    </div>
+    <div class="chart2 chartcontainer">
+      <canvas id="piechart" class="charts"></canvas>
+    </div>
+    <div class="chart3 chartcontainer">
+      <canvas id="doughnutchart" class="charts"></canvas>
+    </div>
+    <div class="chart4 chartcontainer"></div>
+  </div>
+</section>
+
+<div class="placeholder"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+  const ctx = document.getElementById("myChart");
+  const piechart = document.getElementById("piechart");
+  const doughnutchart = document.getElementById("doughnutchart");
+
+  new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels: ["Red", "Blue", "Yellow", "Green", "Purple", "Orange"],
+      datasets: [
+        {
+          label: "# of Votes",
+          data: [12, 19, 3, 5, 2, 3],
+          borderWidth: 1,
+        },
+      ],
+    },
+    options: {
+      scales: {
+        y: {
+          beginAtZero: true,
+        },
+      },
+    },
+  });
+
+  new Chart(piechart, {
+    type: "pie",
+    data: {
+      labels: ["Red", "Blue", "Yellow"],
+      datasets: [
+        {
+          label: "Arrival Inhouse Departure",
+          data: [12, 19, 3],
+          backgroundColor: [
+            "rgb(255, 99, 132)",
+            "rgb(54, 162, 235)",
+            "rgb(255, 205, 86)",
+          ],
+          hoverOffset: 4,
+        },
+      ],
+    },
+  });
+
+  new Chart(doughnutchart, {
+    type: "doughnut",
+    data: {
+      labels: ["Red", "Blue", "Yellow"],
+      datasets: [
+        {
+          label: "Arrival Inhouse Departure",
+          data: [20, 12, 8],
+          backgroundColor: [
+            "rgb(255, 99, 132)",
+            "rgb(54, 162, 235)",
+            "rgb(255, 205, 86)",
+          ],
+          hoverOffset: 4,
+        },
+      ],
+    },
+  });
+</script>
