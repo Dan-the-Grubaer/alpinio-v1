@@ -11,7 +11,9 @@ Die aktuelle Version von Alpinio entwickle ich inzwischen mit Next.js und Postgr
 Dieses Repository zeigt den Stand der ersten Version, mit einer ehrlichen Liste der Schwächen
 (siehe unten).
 
-<!-- Screenshots einfügen: docs/zimmerplan.png, docs/dashboard.png -->
+![Zimmerplan mit zwei Testbuchungen](docs/zimmerplan.png)
+
+<p align="center"><img src="docs/buchung.png" alt="Formular für eine neue Reservierung" width="600"></p>
 
 ## Funktionen
 
@@ -19,7 +21,7 @@ Dieses Repository zeigt den Stand der ersten Version, mit einer ehrlichen Liste 
 - **Zimmerplan:** Zimmer × Tage als Raster, Buchungen als Balken, Zeitraum und Spaltenbreite konfigurierbar
 - **Buchungen** anlegen und bearbeiten (Gast, Personen, Anreise, Abreise, Zimmer, Preis)
 - **Gästekartei:** Gäste anlegen, suchen (Live-Suche nach Nachnamen) und bearbeiten
-- **Dashboard** mit Diagrammen (Chart.js)
+- **Dashboard:** Gerüst mit Chart.js, zeigt noch Beispieldaten statt echter Kennzahlen
 - Validierung und deutsche Fehlermeldungen direkt im Mongoose-Schema
 
 ## Technik
