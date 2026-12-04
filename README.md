@@ -1,4 +1,4 @@
-<p align="center"><img src="GBbooking.svg" alt="Logo" width="120"></p>
+<p align="center"><img src="public/assets/logo_alpinio_nobg.png" alt="Alpinio Logo" width="160"></p>
 
 # Alpinio v1 – Buchungs- und Zimmerplan-System
 
