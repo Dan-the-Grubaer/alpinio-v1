@@ -8,7 +8,7 @@ Entstanden 2024–2025 als Lernprojekt nach meiner Ausbildung zum Software Devel
 gefehlt hat.
 
 Die aktuelle Version von Alpinio entwickle ich inzwischen mit Next.js und PostgreSQL neu.
-Dieses Repository zeigt den Stand der ersten Version, mit einer ehrlichen Liste der Schwächen
+Dieses Repository zeigt den Stand der ersten Version, mit den Schwächen, die ich heute darin sehe
 (siehe unten).
 
 ![Zimmerplan mit zwei Testbuchungen](docs/zimmerplan.png)
